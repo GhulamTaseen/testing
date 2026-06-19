@@ -24,6 +24,24 @@ const CommandPage = () => {
 
   const [item, setItem] = useState();
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
   const validate = () => item && item.type;
 
   return (

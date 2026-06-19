@@ -22,6 +22,31 @@ const formatCalendarTime = (time) => {
 };
 
 const parseRule = (rule) => {
+
+
+bbsdiobnfofnbwofs
+
+
+
+
+
+
+
+
+
+
+
+
+
+rrrrrrrrrrrrrrrrrrrrrr
+
+
+
+
+
+
+
+  oggoiheroi
   if (rule.endsWith('COUNT=1')) {
     return { frequency: 'ONCE' };
   }
